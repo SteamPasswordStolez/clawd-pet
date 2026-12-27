@@ -58,3 +58,9 @@ https://raw.githubusercontent.com/SteamPasswordStolez/clawd-pet/HEAD/INSTALL.md
 Clawd는 Anthropic의 캐릭터예요. 이 모드는 팬이 만든 것으로, Anthropic과 관련이 없고 Anthropic이 보증하지 않아요.
 
 Clawd is Anthropic's character. This is an unofficial fan-made mod, not affiliated with or endorsed by Anthropic.
+
+## 라이선스
+
+코드는 [MIT 라이선스](LICENSE)예요. 자유롭게 쓰고, 고치고, 나눠도 돼요. Clawd 캐릭터는 Anthropic의 것이라 이 라이선스에 포함되지 않아요.
+
+The code is under the [MIT License](LICENSE). The Clawd character belongs to Anthropic and is not covered by it.
