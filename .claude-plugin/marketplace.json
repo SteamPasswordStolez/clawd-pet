@@ -1,0 +1,6 @@
+{
+  "name": "clawd-pet",
+  "description": "입력창 옆에 사는 Clawd (비공식 팬 모드)",
+  "owner": { "name": "SteamPasswordStolez" },
+  "plugins": [{ "name": "clawd-pet", "source": "./" }]
+}
